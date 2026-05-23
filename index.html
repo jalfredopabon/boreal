@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#6f43c0",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary-container": "#cbcbcc",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f6f3f2",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#ccc3d5",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "secondary-container": "#b889ff",
+                    "surface": "#fcf9f8",
+                    "on-primary-container": "#d8c2ff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-surface-variant": "#4a4453",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#d3bbff",
+                    "on-primary-fixed-variant": "#5727a6",
+                    "primary-fixed": "#ebddff",
+                    "tertiary-container": "#555656",
+                    "inverse-primary": "#d3bbff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-container-high": "#eae7e7",
+                    "primary": "#4f1c9e",
+                    "error-container": "#ffdad6",
+                    "surface-off-white": "#FAFAFA",
+                    "inverse-surface": "#313030",
+                    "text-secondary": "#757575",
+                    "surface-container": "#f0eded",
+                    "surface-container-highest": "#e5e2e1",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#7b7484",
+                    "on-secondary-container": "#4a148c",
+                    "surface-bright": "#fcf9f8",
+                    "background": "#fcf9f8",
+                    "tertiary": "#3d3f3f",
+                    "on-secondary-fixed-variant": "#5a2a9c",
+                    "secondary": "#7345b6",
+                    "surface-variant": "#e5e2e1",
+                    "secondary-fixed-dim": "#d7baff",
+                    "border-subtle": "#EEEEEE",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "primary-container": "#673ab7",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#250059",
+                    "whatsapp-green": "#25D366",
+                    "secondary-fixed": "#eddcff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary-fixed": "#280056"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "margin-mobile": "24px",
+                    "container-max": "1280px",
+                    "section-gap": "96px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "price-display": ["Inter"],
+                    "headline-xl": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "price-display": ["20px", {"lineHeight": "1", "letterSpacing": "0", "fontWeight": "500"}],
+                    "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            -webkit-font-smoothing: antialiased;
+        }
+        .gallery-card:hover {
+            box-shadow: 0 20px 40px rgba(0,0,0,0.04);
+            transform: translateY(-4px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-surface border-b border-border-subtle">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant">menu</span>
+</div>
+<div class="font-headline-md text-headline-md tracking-widest text-primary">Boreal</div>
+<div class="cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_bag</span>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto">
+<!-- Hero Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-stack-lg leading-tight">
+                <span class="text-primary italic">Misticismo</span> y arte
+            </h1>
+<p class="font-body-lg text-body-lg text-text-secondary max-w-2xl mx-auto">
+                Descubre una colección disciplinada de artefactos esotéricos y arte moderno de alta gama diseñado para el buscador contemporáneo.
+            </p>
+</section>
+<!-- Featured Image Exhibit -->
+<section class="px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="relative aspect-[21/9] overflow-hidden rounded-lg bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A wide-angle professional photograph of a minimalist art gallery interior with pristine white walls and light gray floors. In the center, a large, mysterious abstract oil painting featuring deep purple and obsidian black swirls is perfectly illuminated by recessed gallery lighting. The atmosphere is quiet, sophisticated, and evokes a sense of modern mysticism through clean lines and ample negative space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSRQW4NHonARavt7IlitMRf_sfOmcMTU00b5ZbNSt-KmX53zZ70Dmq_s_v7zUFQ8WDzi9GU7hWGtfOzpP7xUCtNQyYyFmK0pOxM5_25sxD6V3wAFuSE_DCW0U3yRigqbuQ5RrWWBTQAAZofhA8tR__7W2UhAZSan4NWgYm_chCQ-iblPP6EuTXV0DMCGvsxdRNvtowE5KK8EJYV7liikxmgHKJziPZdvaho2hvCzODgLii49kNo9ab-Ux0vmRkoMEVvJXdn-KIdizP"/>
+<div class="absolute inset-0 bg-black/5 flex items-end p-stack-lg">
+<span class="text-white font-label-md tracking-widest bg-primary px-stack-md py-stack-sm">Exhibición actual</span>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="px-margin-mobile md:px-margin-desktop pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-section-gap">
+<!-- Product 1 -->
+<div class="gallery-card group transition-all duration-500 border border-border-subtle">
+<div class="aspect-[4/5] bg-surface-off-white overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A macro studio shot of a tall, minimalist white unscented candle with a smooth matte texture, placed on a light gray stone plinth. The background is a solid, soft white, emphasizing the object as a museum artifact. The lighting is soft and directional, creating subtle shadows that highlight the candle's clean cylindrical form. The aesthetic is extremely clean and high-end corporate minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALTG2TxuUa5IFieuS9ZG3n9AbI68QFpaQMkbv17sf6iUgK14YdbeKGf3CElKhqZRdpgmk_06OW2LUc9dvi1tkMuaR8W8f74FBzyzFnqZYLftl6L8VT25TJp5_WqK9BBkgRM3JHvtPZvHa_Ggc_HYmZNKW14s21GhyKGfXT4u6pS7Ob1x8gAJDYpiChSDl9w7AuvzGdifDgPla1ERA-pUi8NIPj8ePq1yaOW-hmZwwSaVG2Y0byagTIY0KobdQefJO1S58hXERTJfww"/>
+</div>
+<div class="p-stack-lg bg-white flex flex-col items-start gap-stack-md">
+<div class="flex justify-between items-start w-full">
+<h3 class="font-headline-md text-headline-md text-on-background">Vela aura</h3>
+<span class="font-price-display text-price-display text-text-secondary">$25.00</span>
+</div>
+<p class="text-text-secondary font-body-md text-sm">Recipiente de purificación para espacios modernos.</p>
+<button class="w-full py-4 px-8 border border-primary text-primary font-label-md tracking-widest hover:bg-primary hover:text-white transition-colors duration-300 active:scale-95">
+                            Añadir al presupuesto
+                        </button>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="gallery-card group transition-all duration-500 border border-border-subtle">
+<div class="aspect-[4/5] bg-surface-off-white overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An abstract expressionist oil painting showcasing a complex interplay of deep royal purple and midnight black textures on a textured canvas. The brushwork is deliberate yet mysterious, with small flecks of gold leaf catching the light. The painting is presented in a floating black frame against a bright white gallery wall, maintaining a premium and enigmatic art-gallery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCknmo60md4hFfkYXHuvohKGNaQ-ZnzyKnH0hDWf7E6HrL0arXYk0S43r1bINWXMI9d2JrRApYl_p_KzoTfrAXoKXY-SgQHdlV9Krcjl1s-YUL5ddkgaXFu6dJtcSSkEuuV5lyoo5DApmuD7sgYvv4KbPy4UOxvSh3SKFzZadAeN7v-qqWWoRMSRQ1OKvS2sOLAcl7F-6cQuw-ZI_fxt3u9N6I5jnb709k1T6_8eqHQe7fTcvrBqtngLBycVtA5mvbOXpjczyi-SNU2"/>
+</div>
+<div class="p-stack-lg bg-white flex flex-col items-start gap-stack-md">
+<div class="flex justify-between items-start w-full">
+<h3 class="font-headline-md text-headline-md text-on-background">Pintura al óleo etérea</h3>
+<span class="font-price-display text-price-display text-text-secondary">$120.00</span>
+</div>
+<p class="text-text-secondary font-body-md text-sm">Exploración original 1/1 del vacío.</p>
+<button class="w-full py-4 px-8 border border-primary text-primary font-label-md tracking-widest hover:bg-primary hover:text-white transition-colors duration-300 active:scale-95">
+                            Añadir al presupuesto
+                        </button>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="gallery-card group transition-all duration-500 border border-border-subtle">
+<div class="aspect-[4/5] bg-surface-off-white overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A close-up studio shot of a polished obsidian stone necklace on a delicate silver chain, hanging from a minimalist white ceramic jewelry stand. The volcanic glass stone is sharp and reflective, mirroring the soft studio lights. The background is a gradient of soft grays and whites, creating a serene and premium luxury product feel consistent with curated mysticism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1YfKSBVvYH4OmT1bzoHZ-LjqWvMTvSmUEjTB6mv2fhZtdB58IvQfm5mQf7HwD9fptbRkndQZakJ7wzS7w53tis39CK-zIyRTW5odB6fjU24RIwazL57CP7fgpnQ7Biq8YmyiMIq-OUxAjBlcNmGGJNrh-x4L0uKqgwoggISrWUWEV1ezU06Y5h3tVxySzjlcBLEiNOQRGQCQG2z53KEY2OyOJc_OxPAhHkn7Ew8YoH9uuTr0rEmFNp3SS9i2WuuV8uN0n0rPlg4AW"/>
+</div>
+<div class="p-stack-lg bg-white flex flex-col items-start gap-stack-md">
+<div class="flex justify-between items-start w-full">
+<h3 class="font-headline-md text-headline-md text-on-background">Collar de obsidiana</h3>
+<span class="font-price-display text-price-display text-text-secondary">$45.00</span>
+</div>
+<p class="text-text-secondary font-body-md text-sm">Vidrio volcánico protector, tallado a mano.</p>
+<button class="w-full py-4 px-8 border border-primary text-primary font-label-md tracking-widest hover:bg-primary hover:text-white transition-colors duration-300 active:scale-95">
+                            Añadir al presupuesto
+                        </button>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="gallery-card group transition-all duration-500 border border-border-subtle">
+<div class="aspect-[4/5] bg-surface-off-white overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A bundle of neatly tied dried sage and lavender herbs, secured with a natural twine string. The bundle is placed on a pristine white marble surface under bright, natural daylight. The colors are muted greens and soft purples, emphasizing a clean, organic, and disciplined approach to traditional rituals. The overall composition is airy and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqJAgD956285_kkLEIIEgYWyn62DVKvdJZJA4fhDDW5GHi5yNz4uhvl4M6XxaQX0yFAO_Qxvao0bKuwUDJSqBlCnfPvWRbtGMlYEobiRzdI22B_rupQ3-Axovf152DMdgeh1H0qKlosh8xXjASLL-dYilpiWkMPf1IRxFzKgI-YnI6XpctDk9FY0mrUAGsTcn9rRsJoeiVvVGOM6nm6WrCBBkmd68ZPSlIydWFuH4WNlipk_ye_iR1XBTX7zMcAGnZa2NvE0UQtWLX"/>
+</div>
+<div class="p-stack-lg bg-white flex flex-col items-start gap-stack-md">
+<div class="flex justify-between items-start w-full">
+<h3 class="font-headline-md text-headline-md text-on-background">Atado de hierbas para ritual</h3>
+<span class="font-price-display text-price-display text-text-secondary">$15.00</span>
+</div>
+<p class="text-text-secondary font-body-md text-sm">Racimo botánico cosechado de forma sostenible.</p>
+<button class="w-full py-4 px-8 border border-primary text-primary font-label-md tracking-widest hover:bg-primary hover:text-white transition-colors duration-300 active:scale-95">
+                            Añadir al presupuesto
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Mysticism Link -->
+<section class="bg-surface-container-low py-section-gap px-margin-mobile md:px-margin-desktop text-center border-t border-border-subtle">
+<h2 class="font-headline-md text-headline-md mb-stack-md">Conexión etérea</h2>
+<p class="text-on-surface-variant max-w-md mx-auto mb-stack-lg">Únete a nuestro círculo selecto para recibir invitaciones a exhibiciones privadas y lanzamientos limitados de artefactos.</p>
+<div class="flex flex-col md:flex-row gap-gutter justify-center items-center">
+<input class="bg-transparent border-b border-primary py-4 px-2 w-full max-w-xs focus:outline-none focus:border-b-2 transition-all" placeholder="Correo electrónico" type="email"/>
+<button class="bg-primary text-white py-4 px-stack-lg font-label-md tracking-wider active:scale-95 transition-transform">Suscribirse</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap border-t border-border-subtle bg-surface-container-lowest">
+<div class="flex flex-col items-center justify-center gap-stack-lg max-w-container-max mx-auto px-margin-mobile">
+<div class="font-headline-md text-headline-md text-primary tracking-widest">Boreal</div>
+<div class="flex gap-stack-lg font-body-md text-body-md">
+<a class="text-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Privacidad</a>
+<a class="text-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Envíos</a>
+<a class="text-text-secondary hover:text-primary transition-colors cursor-pointer" href="#">Términos</a>
+</div>
+<p class="font-body-md text-body-md text-text-secondary">© 2024 Boreal. Misticismo Curado.</p>
+</div>
+</footer>
+<!-- WhatsApp FAB -->
+<div class="fixed bottom-margin-mobile right-margin-mobile z-50">
+<a class="flex items-center gap-stack-md bg-primary-container text-white px-6 py-4 rounded-full shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="font-label-md tracking-wider">Presupuesto WhatsApp</span>
+</a>
+</div>
+<!-- Navigation Drawer (Hidden initially) -->
+<div class="h-full w-80 fixed left-0 top-0 z-[60] bg-surface-container-lowest shadow-2xl transition-transform -translate-x-full duration-300" id="drawer">
+<div class="font-headline-md text-headline-md text-primary px-6 py-12">Boreal</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+                Colección
+            </a>
+<a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">palette</span>
+                Galería
+            </a>
+<a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">auto_fix_high</span>
+                Rituales
+            </a>
+<a class="flex items-center gap-4 px-6 py-4 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="#">
+<span class="material-symbols-outlined">mail</span>
+                Contacto
+            </a>
+</nav>
+</div>
+<script>
+        // Simple Interaction Logic
+        const menuBtn = document.querySelector('.material-symbols-outlined[textContent="menu"]');
+        const drawer = document.getElementById('drawer');
+        let isOpen = false;
+
+        document.querySelectorAll('.material-symbols-outlined').forEach(icon => {
+            if (icon.textContent === 'menu') {
+                icon.parentElement.addEventListener('click', () => {
+                    isOpen = !isOpen;
+                    drawer.style.transform = isOpen ? 'translateX(0)' : 'translateX(-100%)';
+                });
+            }
+        });
+
+        // Close drawer on click outside
+        document.addEventListener('click', (e) => {
+            if (isOpen && !drawer.contains(e.target) && !e.target.closest('.cursor-pointer')) {
+                isOpen = false;
+                drawer.style.transform = 'translateX(-100%)';
+            }
+        });
+    </script>
+</body></html>
